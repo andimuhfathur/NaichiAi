@@ -1,0 +1,526 @@
+{
+  "metadata": {
+    "version": "2.2.0",
+    "lokasi": "Pasar Wonomulyo & Pemasok Polewali Mandar",
+    "satuan_universal": [
+      "kg",
+      "liter",
+      "pcs"
+    ],
+    "last_updated": "2026-12-06",
+    "catatan": "Seluruh 32 bahan baku dinormalisasi ke satuan universal (kg, liter, pcs). Laravel mengonversi gram->kg dan ml->liter sebelum mengirim ke FastAPI."
+  },
+  "items": {
+    "udang": {
+      "nama_tampil": "Udang Segar",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 55000,
+      "min_wajar_rp": 45000,
+      "max_wajar_rp": 70000,
+      "wajib_timbang_ulang": true,
+      "n_samples": 3,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        50000,
+        55000,
+        60000
+      ]
+    },
+    "cumi": {
+      "nama_tampil": "Cumi Segar",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 20000,
+      "min_wajar_rp": 18000,
+      "max_wajar_rp": 30000,
+      "wajib_timbang_ulang": true,
+      "n_samples": 3,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        18333,
+        20000,
+        22000
+      ]
+    },
+    "alpukat": {
+      "nama_tampil": "Alpukat",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 20000,
+      "min_wajar_rp": 18000,
+      "max_wajar_rp": 30000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        20000,
+        20000,
+        25000
+      ]
+    },
+    "jeruk_manis": {
+      "nama_tampil": "Jeruk Manis",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 12000,
+      "min_wajar_rp": 10000,
+      "max_wajar_rp": 15000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti_efek_mbg",
+      "history_prices": [
+        10000,
+        12000,
+        15000
+      ]
+    },
+    "jeruk_nipis": {
+      "nama_tampil": "Jeruk Nipis",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 12000,
+      "min_wajar_rp": 10000,
+      "max_wajar_rp": 15000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        12000,
+        14000
+      ]
+    },
+    "bawang_bombay": {
+      "nama_tampil": "Bawang Bombay",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 30000,
+      "min_wajar_rp": 26000,
+      "max_wajar_rp": 35000,
+      "wajib_timbang_ulang": true,
+      "n_samples": 2,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        30000,
+        30000
+      ]
+    },
+    "bawang_merah": {
+      "nama_tampil": "Bawang Merah",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 35000,
+      "min_wajar_rp": 28000,
+      "max_wajar_rp": 45000,
+      "wajib_timbang_ulang": true,
+      "n_samples": 2,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        35000,
+        36000
+      ]
+    },
+    "bawang_putih": {
+      "nama_tampil": "Bawang Putih",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 40000,
+      "min_wajar_rp": 34000,
+      "max_wajar_rp": 48000,
+      "wajib_timbang_ulang": true,
+      "n_samples": 2,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        38000,
+        40000
+      ]
+    },
+    "cabai_rawit": {
+      "nama_tampil": "Cabai Rawit",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 45000,
+      "min_wajar_rp": 30000,
+      "max_wajar_rp": 65000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        40000,
+        50000
+      ]
+    },
+    "cabai_merah": {
+      "nama_tampil": "Cabai Merah Besar",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 38000,
+      "min_wajar_rp": 28000,
+      "max_wajar_rp": 52000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        35000,
+        40000
+      ]
+    },
+    "tomat": {
+      "nama_tampil": "Tomat",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 14000,
+      "min_wajar_rp": 10000,
+      "max_wajar_rp": 20000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        12000,
+        15000
+      ]
+    },
+    "kentang": {
+      "nama_tampil": "Kentang",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 18000,
+      "min_wajar_rp": 15000,
+      "max_wajar_rp": 24000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 1,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        18000
+      ]
+    },
+    "wortel": {
+      "nama_tampil": "Wortel",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 15000,
+      "min_wajar_rp": 12000,
+      "max_wajar_rp": 20000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 1,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        15000
+      ]
+    },
+    "pisang": {
+      "nama_tampil": "Pisang (per sisir/pcs)",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "pcs",
+      "median_rp": 18000,
+      "min_wajar_rp": 14000,
+      "max_wajar_rp": 25000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 1,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        18000
+      ]
+    },
+    "buah_naga": {
+      "nama_tampil": "Buah Naga",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "kg",
+      "median_rp": 22000,
+      "min_wajar_rp": 16000,
+      "max_wajar_rp": 30000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 1,
+      "sumber": "estimasi_pasar_polman",
+      "history_prices": [
+        22000
+      ]
+    },
+    "sawi_hijau": {
+      "nama_tampil": "Sawi Hijau (per ikat/pcs)",
+      "jalur_default": "pasar_basah_subuh",
+      "satuan": "pcs",
+      "median_rp": 5000,
+      "min_wajar_rp": 3000,
+      "max_wajar_rp": 8000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 1,
+      "sumber": "wawancara_uti",
+      "history_prices": [
+        5000
+      ]
+    },
+    "ayam_potong": {
+      "nama_tampil": "Ayam Potong (per ekor/pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 45000,
+      "min_wajar_rp": 40000,
+      "max_wajar_rp": 52000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 4,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        44000,
+        45000,
+        45000,
+        46000
+      ]
+    },
+    "telur_ayam": {
+      "nama_tampil": "Telur Ayam (per butir/pcs; 1 rak = 30 pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 1833,
+      "min_wajar_rp": 1667,
+      "max_wajar_rp": 2100,
+      "wajib_timbang_ulang": false,
+      "n_samples": 4,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        1800,
+        1833,
+        1833,
+        1867
+      ]
+    },
+    "es_batu_kristal": {
+      "nama_tampil": "Es Batu Kristal (per pack/pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 15000,
+      "min_wajar_rp": 12000,
+      "max_wajar_rp": 18000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        15000,
+        15000,
+        15000
+      ]
+    },
+    "air_galon": {
+      "nama_tampil": "Air Galon (per galon/pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 20000,
+      "min_wajar_rp": 18000,
+      "max_wajar_rp": 23000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        20000,
+        20000,
+        20000
+      ]
+    },
+    "air_mineral_600ml": {
+      "nama_tampil": "Air Mineral 600ml (per botol/pcs; 1 dus = 24 pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 2000,
+      "min_wajar_rp": 1833,
+      "max_wajar_rp": 2300,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        1958,
+        2000,
+        2042
+      ]
+    },
+    "gas_lpg_12kg": {
+      "nama_tampil": "Gas LPG 12kg (per tabung/pcs)",
+      "jalur_default": "pemasok_rutin",
+      "satuan": "pcs",
+      "median_rp": 215000,
+      "min_wajar_rp": 200000,
+      "max_wajar_rp": 235000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "wawancara_uti_pemasok_rutin",
+      "history_prices": [
+        210000,
+        215000,
+        220000
+      ]
+    },
+    "beras": {
+      "nama_tampil": "Beras Medium/Premium (per kg; 1 karung = 25 kg)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "kg",
+      "median_rp": 14400,
+      "min_wajar_rp": 13200,
+      "max_wajar_rp": 16400,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        14200,
+        14400,
+        14600
+      ]
+    },
+    "minyak_goreng": {
+      "nama_tampil": "Minyak Goreng (per liter; 1 pouch 2L = 2 liter)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "liter",
+      "median_rp": 18000,
+      "min_wajar_rp": 16000,
+      "max_wajar_rp": 21500,
+      "wajib_timbang_ulang": false,
+      "n_samples": 4,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        17500,
+        18000,
+        18250,
+        18500
+      ]
+    },
+    "gula_pasir": {
+      "nama_tampil": "Gula Pasir (per kg)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "kg",
+      "median_rp": 17500,
+      "min_wajar_rp": 15500,
+      "max_wajar_rp": 21000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 4,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        17000,
+        17500,
+        17500,
+        18000
+      ]
+    },
+    "susu_uht": {
+      "nama_tampil": "Susu UHT Full Cream (per liter)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "liter",
+      "median_rp": 19500,
+      "min_wajar_rp": 17500,
+      "max_wajar_rp": 23000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 4,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        19000,
+        19500,
+        19500,
+        20000
+      ]
+    },
+    "susu_kental_manis": {
+      "nama_tampil": "Susu Kental Manis (per kaleng/pcs)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "pcs",
+      "median_rp": 12500,
+      "min_wajar_rp": 11000,
+      "max_wajar_rp": 15000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        12000,
+        12500,
+        13000
+      ]
+    },
+    "tepung_terigu": {
+      "nama_tampil": "Tepung Terigu (per kg)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "kg",
+      "median_rp": 13500,
+      "min_wajar_rp": 11500,
+      "max_wajar_rp": 16500,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        13000,
+        13500,
+        14000
+      ]
+    },
+    "garam_dapur": {
+      "nama_tampil": "Garam Dapur (per kg; 1 bks 500g = 0.5 kg)",
+      "jalur_default": "toko_grosir_kering",
+      "satuan": "kg",
+      "median_rp": 12000,
+      "min_wajar_rp": 10000,
+      "max_wajar_rp": 16000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "nota_grosir",
+      "history_prices": [
+        12000,
+        12000
+      ]
+    },
+    "bubuk_minuman": {
+      "nama_tampil": "Bubuk Minuman Rasa (per kg)",
+      "jalur_default": "online",
+      "satuan": "kg",
+      "median_rp": 65000,
+      "min_wajar_rp": 55000,
+      "max_wajar_rp": 80000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 3,
+      "sumber": "nota_online",
+      "history_prices": [
+        62000,
+        65000,
+        68000
+      ]
+    },
+    "kopi_biji": {
+      "nama_tampil": "Biji Kopi House Blend (per kg)",
+      "jalur_default": "online",
+      "satuan": "kg",
+      "median_rp": 145000,
+      "min_wajar_rp": 125000,
+      "max_wajar_rp": 175000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "nota_online",
+      "history_prices": [
+        140000,
+        150000
+      ]
+    },
+    "sirup_brown_sugar": {
+      "nama_tampil": "Sirup Gula Aren / Brown Sugar (per liter)",
+      "jalur_default": "online",
+      "satuan": "liter",
+      "median_rp": 45000,
+      "min_wajar_rp": 38000,
+      "max_wajar_rp": 55000,
+      "wajib_timbang_ulang": false,
+      "n_samples": 2,
+      "sumber": "nota_online",
+      "history_prices": [
+        44000,
+        46000
+      ]
+    },
+    "ING-COFFEE": {
+      "nama_tampil": "Bubuk Kopi",
+      "jalur_default": "online",
+      "satuan": "kg",
+      "median_rp": 20000.0,
+      "min_wajar_rp": 17000.0,
+      "max_wajar_rp": 23000.0,
+      "wajib_timbang_ulang": true,
+      "n_samples": 1,
+      "sumber": "tervalidasi_master_inventory_laravel",
+      "history_prices": [
+        20000.0
+      ]
+    }
+  }
+}

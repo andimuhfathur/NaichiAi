@@ -1,0 +1,95 @@
+{
+  "version": "2.2.0",
+  "timezone": "Asia/Makassar",
+  "universal_units": {
+    "allowed": [
+      "kg",
+      "liter",
+      "pcs"
+    ],
+    "laravel_internal_units": {
+      "weight": "gram (normalized to kg before sending to FastAPI)",
+      "volume": "ml (normalized to liter before sending to FastAPI)",
+      "count": "pcs (sent as pcs)"
+    }
+  },
+  "procurement_channels": {
+    "pasar_basah_subuh": {
+      "max_hour_wita": 8.0,
+      "ideal_window_wita": [
+        5.0,
+        7.0
+      ],
+      "price_increase_threshold_pct": 25.0,
+      "requires_paper_receipt": false,
+      "late_flag": "JAM_PENGECER_BASAH",
+      "late_note": "Belanja pasar basah lewat pukul 08:00 WITA berisiko mendapat harga pengecer/tangan kedua."
+    },
+    "toko_grosir_kering": {
+      "max_hour_wita": 17.0,
+      "ideal_window_wita": [
+        13.0,
+        16.0
+      ],
+      "price_increase_threshold_pct": 25.0,
+      "requires_paper_receipt": true,
+      "late_flag": "JAM_BELANJA_KERING_TIDAK_WAJAR",
+      "late_note": "Belanja toko grosir bahan kering di luar jam operasional normal (lewat 17:00 WITA)."
+    },
+    "pemasok_rutin": {
+      "max_hour_wita": null,
+      "ideal_window_wita": null,
+      "price_increase_threshold_pct": 15.0,
+      "requires_paper_receipt": true,
+      "late_flag": null,
+      "late_note": null
+    },
+    "online": {
+      "max_hour_wita": null,
+      "ideal_window_wita": null,
+      "price_increase_threshold_pct": 25.0,
+      "requires_paper_receipt": true,
+      "late_flag": null,
+      "late_note": null
+    }
+  },
+  "materiality_threshold_rp": {
+    "info_log_max_exclusive": 50000,
+    "waspada_min": 50000,
+    "kritis_min": 100000
+  },
+  "short_weight": {
+    "tolerance_pct": 10.0,
+    "critical_pct": 15.0,
+    "critical_loss_rp": 50000
+  },
+  "stop_buy_rules": {
+    "alpukat": {
+      "max_buy_price_rp": 35000,
+      "unit": "kg",
+      "substitutes": [
+        "jus_jeruk",
+        "green_tea"
+      ],
+      "message": "Harga alpukat melewati batas untung (>= Rp35.000/kg). STOP BELI dan alihkan promosi minuman ke Jus Jeruk atau Green Tea."
+    }
+  },
+  "knn_decay": {
+    "k_neighbors": 7,
+    "initial_synthetic_weight": 0.3,
+    "real_feedback_weight": 1.0,
+    "decay_target_real_samples": 300,
+    "ml_alert_prob_threshold": 0.65
+  },
+  "demand_forecast": {
+    "default_kapasitas_maks": 500,
+    "default_waste_buffer_pct": 7.5,
+    "rolling_baseline_window": 30
+  },
+  "retraining_validation_gate": {
+    "min_audit_precision": 0.8,
+    "min_audit_recall": 0.7,
+    "max_demand_mae_porsi": 45.0,
+    "min_demand_r2": 0.4
+  }
+}

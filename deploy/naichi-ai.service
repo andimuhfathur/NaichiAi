@@ -1,0 +1,17 @@
+[Unit]
+Description=Naichi Cafe AI Microservice (FastAPI v2.2.0)
+After=network.target
+
+[Service]
+Type=simple
+User=naichi
+Group=naichi
+WorkingDirectory=/var/www/naichi-ai
+EnvironmentFile=/var/www/naichi-ai/.env
+ExecStart=/var/www/naichi-ai/venv/bin/uvicorn main:app --host 127.0.0.1 --port 8001 --workers 1
+Restart=always
+RestartSec=5
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

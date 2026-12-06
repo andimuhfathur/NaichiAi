@@ -1,0 +1,39 @@
+{
+  "version": "2.2.0",
+  "trained_at": "2026-11-28T02:25:05",
+  "audit_model": {
+    "data_maturity": "cold_start_synthetic",
+    "n_synthetic_samples": 900,
+    "n_real_feedback_samples": 0,
+    "synthetic_weight_used": 0.3,
+    "holdout_precision": 1.0,
+    "holdout_recall": 0.9882,
+    "confusion_matrix": {
+      "tn": 140,
+      "fp": 0,
+      "fn": 1,
+      "tp": 84
+    },
+    "channel_markup_recall": {
+      "pasar_basah_subuh": 1.0,
+      "toko_grosir_kering": 1.0,
+      "pemasok_rutin": 0.9231,
+      "online": 1.0
+    },
+    "short_weight_recall_when_weighed": 1.0,
+    "short_weight_recall_when_NOT_weighed_blindspot": 0.0
+  },
+  "demand_model": {
+    "data_source": "simulated_cold_start_calibrated",
+    "n_days_total": 365,
+    "chronological_holdout_mae_porsi": 14.37,
+    "chronological_holdout_rmse_porsi": 18.73,
+    "chronological_holdout_r2": 0.7914
+  },
+  "honest_disclaimer": "Metrik di atas berasal dari data cold-start/simulasi terkalibrasi selama data transaksi POS dan feedback berlabel Om Ari/Cika belum terkumpul. Akurasi produksi nyata hanya dapat diukur setelah 2-3 bulan operasional live dan retraining menggunakan CSV asli dari backend Laravel.",
+  "validation_gate": {
+    "audit_model_passed": true,
+    "demand_model_passed": true,
+    "all_passed": true
+  }
+}
